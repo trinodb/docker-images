@@ -11,7 +11,7 @@
 # limitations under the License.
 
 ARG ARCH
-FROM alpine:3.20 AS hadoop
+FROM alpine:3.24 AS hadoop
 
 ARG HADOOP_VERSION=3.4.2
 
